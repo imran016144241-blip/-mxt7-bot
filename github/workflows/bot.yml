@@ -20,7 +20,7 @@ jobs:
       - name: Run bot
         run: node bot.js
         env:
-          BOT_TOKEN: ${{8997366985:AAFewPbrrLTaC4ZUcTd6VGCVM956eGnGZnk}}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PANEL_PASSWORD: ${{ secrets.PANEL_PASSWORD }}
       - name: Save state
